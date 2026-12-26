@@ -1,0 +1,8 @@
+{
+  "schools":[
+    {"date":"2024 — 2027 (expected)","degree":"B.Sc. in Computer Science & Engineering","school":"Daffodil International University","detail":"Final-year undergraduate · Dhaka, Bangladesh"},
+    {"date":"2022","degree":"Higher Secondary Certificate (Science)","school":"Kushtia Govt. Central College","detail":"GPA 5.00 / 5.00"},
+    {"date":"2020","degree":"Secondary School Certificate (Science)","school":"Joradaha Secondary School","detail":"GPA 5.00 / 5.00"}
+  ],
+  "semesters":[{"name":"Spring ’24","gpa":3.50},{"name":"Fall ’24","gpa":3.77},{"name":"Spring ’25","gpa":3.39},{"name":"Summer ’25","gpa":3.94},{"name":"Fall ’25","gpa":3.72},{"name":"Spring ’26","gpa":3.53},{"name":"Summer ’26","gpa":3.81}]
+}

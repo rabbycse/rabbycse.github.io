@@ -1,0 +1,6 @@
+[
+ {"title":"AI & data","description":"Exploration, modeling and communicating insights.","items":["Machine Learning","Deep Learning","Computer Vision","NLP","Data Science","Data Visualization","Python"]},
+ {"title":"Product engineering","description":"Interfaces, APIs and reliable application flows.","items":["Next.js","React","TypeScript","JavaScript","Tailwind CSS","FastAPI","Spring Boot","REST APIs","Chart.js","Recharts"]},
+ {"title":"Core computing","description":"Programming foundations and structured data.","items":["Java","C","C++","SQL","MySQL","SQLite","H2","Data Structures","Algorithms","Flex / Bison"]},
+ {"title":"Tools & infrastructure","description":"Building, collaborating and shipping.","items":["Git","GitHub","AWS fundamentals","Docker","Postman","Figma","VS Code","IntelliJ IDEA","Scrum","UML"]}
+]

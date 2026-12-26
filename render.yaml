@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: rabby-portfolio
+    runtime: static
+    branch: main
+    buildCommand: npm ci && npm run check && npm run build
+    staticPublishPath: ./out
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
